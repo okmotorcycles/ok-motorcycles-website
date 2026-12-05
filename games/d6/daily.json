@@ -1,25 +1,22 @@
 {
-  "date": "2026-12-04",
-  "day": "Friday",
-  "par": 19,
-  "text": "0 0 T1 0 # #\n0 B1 g # # #\n# # # # # #\nP0 # # # T1 #\n# # # # P0 #\nG # 0 0 # 0",
-  "generated": "2026-12-04T23:01:35.696Z",
+  "date": "2026-12-05",
+  "day": "Saturday",
+  "par": 17,
+  "text": "# # 0 0 0 # #\n# # 0 0 0 # MU\nG B3 # 0 P0 # #\n# T5 # # # # #\n# # P0 # # # #\n# # B1 # # # #\n# # g # # # #",
+  "generated": "2026-12-05T22:37:45.691Z",
   "stats": {
-    "pressure": 1.9,
-    "freePar": 10,
+    "pressure": 2.83,
+    "freePar": 6,
     "optimalRoutes": 1,
     "tiles": [
+      "conveyor",
       "portal"
     ],
     "tasks": 3,
-    "size": "6x6",
-    "states": 4893
+    "size": "7x7",
+    "states": 4311
   },
   "history": [
-    {
-      "date": "2026-09-05",
-      "hash": "928e45a4"
-    },
     {
       "date": "2026-09-06",
       "hash": "e199e2f3"
@@ -375,6 +372,10 @@
     {
       "date": "2026-12-04",
       "hash": "4edc014e"
+    },
+    {
+      "date": "2026-12-05",
+      "hash": "20b127e4"
     }
   ]
 }
